@@ -87,25 +87,69 @@
 
         <div class="section-main">
           <div class="case-list">
-            <!-- Row 1 -->
-            <article class="case-row" tabindex="0" role="button" data-project="payment-notification">
+            <!-- SYS-01: Loginless Payment Link (In Development) -->
+            <article class="case-row" tabindex="0" role="button" data-project="loginless-payment">
               <div class="case-row-header">
-                <span class="case-id">SYS-01 &bull; EDTECH &amp; BILLING</span>
+                <span class="case-id">SYS-01 &bull; PAYMENT GATEWAY &amp; SECURITY [IN DEVELOPMENT]</span>
                 <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
               </div>
-              <h3 class="case-title">Loginless Encrypted Payment Link &amp; Dynamic Notification Engine</h3>
+              <h3 class="case-title">Loginless Encrypted Payment Link Module</h3>
               <p class="case-excerpt">
-                Modul pembayaran tagihan sekolah tanpa sesi login menggunakan enkripsi OpenSSL &amp; validasi token Base32, terhubung dengan template engine notifikasi bersyarat (<em>if-else</em> &amp; <em>loop rendering</em>).
+                Modul pembayaran tagihan sekolah dan pendaftaran tanpa sesi login melalui URL terenkripsi menggunakan <strong>OpenSSL</strong> dan validasi token <strong>Base32</strong> untuk memeriksa tagihan, riwayat transaksi, dan pembayaran langsung.
               </p>
               <div class="case-tech">
-                Golang &middot; PHP / Laravel &middot; PostgreSQL &middot; Redis &middot; OpenSSL
+                PHP &middot; Laravel &middot; MySQL &middot; OpenSSL &middot; Base32 Token &middot; REST API
               </div>
             </article>
 
-            <!-- Row 2 -->
+            <!-- SYS-02: Dynamic Notification Engine -->
+            <article class="case-row" tabindex="0" role="button" data-project="notification-engine">
+              <div class="case-row-header">
+                <span class="case-id">SYS-02 &bull; MESSAGING &amp; NOTIFICATION CENTER</span>
+                <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
+              </div>
+              <h3 class="case-title">Dynamic Template Notification Engine</h3>
+              <p class="case-excerpt">
+                Pengembangan ulang layanan Notification Center agar mampu memproses template dinamis yang mendukung evaluasi logika bersyarat (<em>if conditions</em>) serta perulangan item (<em>loop rendering</em>) untuk notifikasi yang terpersonalisasi.
+              </p>
+              <div class="case-tech">
+                Golang &middot; PHP / Laravel &middot; PostgreSQL &middot; Redis &middot; REST API
+              </div>
+            </article>
+
+            <!-- SYS-03: Voucher Engine PintroPay -->
+            <article class="case-row" tabindex="0" role="button" data-project="pintropay-voucher">
+              <div class="case-row-header">
+                <span class="case-id">SYS-03 &bull; FINTECH &amp; BILLING ENGINE (PINTROPAY)</span>
+                <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
+              </div>
+              <h3 class="case-title">Voucher &amp; Promotional Discount Engine</h3>
+              <p class="case-excerpt">
+                Arsitektur sistem manajemen dan validasi voucher diskon pada platform pembayaran PintroPay, mencakup pembatasan kuota konkuren (<em>concurrency-safe</em>), aturan kelayakan transaksi, serta kalkulasi potongan tagihan otomatis.
+              </p>
+              <div class="case-tech">
+                PHP &middot; Laravel &middot; MySQL &middot; Redis &middot; REST API
+              </div>
+            </article>
+
+            <article class="case-row" tabindex="0" role="button" data-project="pintro-lifestyle">
+              <div class="case-row-header">
+                <span class="case-id">SYS-04 &bull; FULLSTACK MOBILE-WEB ECOSYSTEM</span>
+                <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
+              </div>
+              <h3 class="case-title">Fullstack Mobile-Web Platform: Pintro Mart, Pintro Event &amp; Pintro Donasi</h3>
+              <p class="case-excerpt">
+                Pengembangan aplikasi <em>mobile-web</em> secara <em>end-to-end</em> (antarmuka responsif hingga arsitektur backend) untuk ekosistem gaya hidup sekolah meliputi e-commerce (Pintro Mart), registrasi &amp; tiket acara (Pintro Event), serta platform donasi digital (Pintro Donasi).
+              </p>
+              <div class="case-tech">
+                PHP / Laravel &middot; HTML / CSS / JavaScript &middot; PostgreSQL &middot; MySQL
+              </div>
+            </article>
+
+            <!-- SYS-05: Microservices Migration & RabbitMQ -->
             <article class="case-row" tabindex="0" role="button" data-project="microservices-migration">
               <div class="case-row-header">
-                <span class="case-id">SYS-02 &bull; MARKETPLACE CORE</span>
+                <span class="case-id">SYS-05 &bull; MARKETPLACE CORE</span>
                 <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
               </div>
               <h3 class="case-title">High-Throughput Microservices Migration &amp; Event-Driven Email</h3>
@@ -117,10 +161,10 @@
               </div>
             </article>
 
-            <!-- Row 3 -->
+            <!-- SYS-06: UKUR Properti & UKUR Cari -->
             <article class="case-row" tabindex="0" role="button" data-project="properti-credit">
               <div class="case-row-header">
-                <span class="case-id">SYS-03 &bull; PROPERTY &amp; GEO-DIRECTORY</span>
+                <span class="case-id">SYS-06 &bull; PROPERTY &amp; GEO-DIRECTORY</span>
                 <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
               </div>
               <h3 class="case-title">Property Listing Credit Engine &amp; Geo-Search Backend</h3>
@@ -132,10 +176,10 @@
               </div>
             </article>
 
-            <!-- Row 4 -->
+            <!-- SYS-07: Kedaisayur Supply Chain & Multi-Gateway -->
             <article class="case-row" tabindex="0" role="button" data-project="supply-chain-payment">
               <div class="case-row-header">
-                <span class="case-id">SYS-04 &bull; SUPPLY CHAIN &amp; LOGISTICS</span>
+                <span class="case-id">SYS-07 &bull; SUPPLY CHAIN &amp; LOGISTICS</span>
                 <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
               </div>
               <h3 class="case-title">Multi-Gateway Payment &amp; End-to-End Supply Chain (OMS/WMS/POD)</h3>
