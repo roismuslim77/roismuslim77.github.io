@@ -24,7 +24,13 @@
         <a href="#stack"><span class="nav-num">04.</span> Stack</a>
         <a href="#contact"><span class="nav-num">05.</span> Contact</a>
       </nav>
-      <button class="nav-toggle" id="navToggle" aria-label="Menu">MENU</button>
+      <div class="topbar-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="id">ID</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">MENU</button>
+      </div>
     </div>
   </header>
 
@@ -39,15 +45,15 @@
 
         <h1 class="hero-name">M Rois Muslim</h1>
 
-        <p class="hero-lead">
+        <p class="hero-lead" data-i18n-html="hero.lead">
           Merancang sistem backend berkinerja tinggi dengan <strong>Golang</strong> &amp; <strong>PHP/Laravel</strong>.
           Berpengalaman 6+ tahun membangun arsitektur <em>microservices</em>, integrasi multi-<em>payment gateway</em>,
           dan pemrosesan transaksi asinkron untuk ekosistem EdTech, Marketplace, dan Supply Chain.
         </p>
 
         <div class="hero-links">
-          <a href="#systems" class="action-btn action-solid">Eksplorasi Studi Kasus &darr;</a>
-          <a href="CV_M_Rois_Muslim.pdf" download class="action-btn action-outline">Download CV (.pdf)</a>
+          <a href="#systems" class="action-btn action-solid" data-i18n="hero.ctaSystems">Eksplorasi Studi Kasus &darr;</a>
+          <a href="CV_M_Rois_Muslim.pdf" download class="action-btn action-outline" data-i18n="hero.ctaCv">Download CV (.pdf)</a>
           <a href="https://github.com/roismuslim77" target="_blank" rel="noopener noreferrer" class="text-link">github.com/roismuslim77 &nearr;</a>
           <a href="https://linkedin.com/in/roismuslim77" target="_blank" rel="noopener noreferrer" class="text-link">linkedin.com/in/roismuslim77 &nearr;</a>
         </div>
@@ -80,7 +86,7 @@
         <aside class="section-aside">
           <span class="sec-index">INDEX // 01</span>
           <h2 class="sec-heading">Selected Systems</h2>
-          <p class="sec-note">
+          <p class="sec-note" data-i18n="systems.note">
             Pilih baris studi kasus untuk membuka diagram arsitektur, rincian masalah teknis, dan keputusan desain sistem.
           </p>
         </aside>
@@ -94,7 +100,7 @@
                 <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
               </div>
               <h3 class="case-title">Loginless Encrypted Payment Link Module</h3>
-              <p class="case-excerpt">
+              <p class="case-excerpt" data-i18n-html="systems.sys01.excerpt">
                 Modul pembayaran tagihan sekolah dan pendaftaran tanpa sesi login melalui URL terenkripsi menggunakan <strong>OpenSSL</strong> dan validasi token <strong>Base32</strong> untuk memeriksa tagihan, riwayat transaksi, dan pembayaran langsung.
               </p>
               <div class="case-tech">
@@ -109,7 +115,7 @@
                 <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
               </div>
               <h3 class="case-title">Dynamic Template Notification Engine</h3>
-              <p class="case-excerpt">
+              <p class="case-excerpt" data-i18n-html="systems.sys02.excerpt">
                 Pengembangan ulang layanan Notification Center agar mampu memproses template dinamis yang mendukung evaluasi logika bersyarat (<em>if conditions</em>) serta perulangan item (<em>loop rendering</em>) untuk notifikasi yang terpersonalisasi.
               </p>
               <div class="case-tech">
@@ -124,7 +130,7 @@
                 <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
               </div>
               <h3 class="case-title">Voucher &amp; Promotional Discount Engine</h3>
-              <p class="case-excerpt">
+              <p class="case-excerpt" data-i18n-html="systems.sys03.excerpt">
                 Arsitektur sistem manajemen dan validasi voucher diskon pada platform pembayaran PintroPay, mencakup pembatasan kuota konkuren (<em>concurrency-safe</em>), aturan kelayakan transaksi, serta kalkulasi potongan tagihan otomatis.
               </p>
               <div class="case-tech">
@@ -138,7 +144,7 @@
                 <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
               </div>
               <h3 class="case-title">Fullstack Mobile-Web Platform: Pintro Mart, Pintro Event &amp; Pintro Donasi</h3>
-              <p class="case-excerpt">
+              <p class="case-excerpt" data-i18n-html="systems.sys04.excerpt">
                 Pengembangan aplikasi <em>mobile-web</em> secara <em>end-to-end</em> (antarmuka responsif hingga arsitektur backend) untuk ekosistem gaya hidup sekolah meliputi e-commerce (Pintro Mart), registrasi &amp; tiket acara (Pintro Event), serta platform donasi digital (Pintro Donasi).
               </p>
               <div class="case-tech">
@@ -153,7 +159,7 @@
                 <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
               </div>
               <h3 class="case-title">High-Throughput Microservices Migration &amp; Event-Driven Email</h3>
-              <p class="case-excerpt">
+              <p class="case-excerpt" data-i18n-html="systems.sys05.excerpt">
                 Refactoring layanan notifikasi, email, dan enkripsi dari NestJS ke Golang (Gin) serta penerapan RabbitMQ message broker untuk reliabilitas pengiriman pesan asinkron.
               </p>
               <div class="case-tech">
@@ -168,7 +174,7 @@
                 <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
               </div>
               <h3 class="case-title">Property Listing Credit Engine &amp; Geo-Search Backend</h3>
-              <p class="case-excerpt">
+              <p class="case-excerpt" data-i18n-html="systems.sys06.excerpt">
                 Arsitektur backend dari nol untuk sistem kredit kuota penayangan properti dengan transaksi aman terhadap <em>concurrency</em> serta pencarian direktori toko berbasis Elasticsearch &amp; Google Maps API.
               </p>
               <div class="case-tech">
@@ -183,7 +189,7 @@
                 <span class="case-cta">[ INSPECT ARCHITECTURE &rarr; ]</span>
               </div>
               <h3 class="case-title">Multi-Gateway Payment &amp; End-to-End Supply Chain (OMS/WMS/POD)</h3>
-              <p class="case-excerpt">
+              <p class="case-excerpt" data-i18n-html="systems.sys07.excerpt">
                 Layanan pembayaran terpusat (Midtrans, DOKU, Faspay) dan integrasi logistik Anteraja API yang mengorkestrasi pesanan pelanggan, stok gudang (WMS), hingga bukti pengiriman kurir (POD).
               </p>
               <div class="case-tech">
@@ -201,7 +207,7 @@
         <aside class="section-aside">
           <span class="sec-index">INDEX // 02</span>
           <h2 class="sec-heading">Engineering &amp; Infra</h2>
-          <p class="sec-note">
+          <p class="sec-note" data-i18n="infra.note">
             Praktik keandalan sistem, pengujian beban, dan pengelolaan infrastruktur mandiri.
           </p>
         </aside>
@@ -211,7 +217,7 @@
             <div class="infra-item">
               <span class="infra-label">02.1 // CONCURRENCY &amp; LOAD TESTING</span>
               <h3>Race Condition &amp; Webhook Idempotency</h3>
-              <p>
+              <p data-i18n-html="infra.item1">
                 Melakukan simulasi beban tinggi dan pengujian <em>race condition</em> menggunakan <strong>Grafana k6</strong> pada endpoint transaksi, dilengkapi <em>database row/transaction locking</em> serta validasi <em>idempotency key</em> pada callback payment gateway.
               </p>
             </div>
@@ -219,7 +225,7 @@
             <div class="infra-item">
               <span class="infra-label">02.2 // SELF-HOSTED &amp; AUTOMATION</span>
               <h3>Linux Homelab &amp; AI Routing Gateway</h3>
-              <p>
+              <p data-i18n-html="infra.item2">
                 Mengelola server mandiri berbasis Docker &amp; Ubuntu/Debian dengan Nginx Reverse Proxy, Cloudflare Tunnel, Tailscale mesh VPN, orkestrasi local/cloud LLM routing gateway, serta otomasi <em>webhook</em> n8n.
               </p>
             </div>
@@ -227,7 +233,7 @@
             <div class="infra-item">
               <span class="infra-label">02.3 // DATA MODELING</span>
               <h3>Relational Schema &amp; Query Optimization</h3>
-              <p>
+              <p data-i18n="infra.item3">
                 Perancangan struktur database kompleks menggunakan DBML / DrawDB, penyusunan composite index pada PostgreSQL &amp; MySQL, serta strategi caching layer menggunakan Redis untuk mengurangi beban I/O database.
               </p>
             </div>
@@ -242,7 +248,7 @@
         <aside class="section-aside">
           <span class="sec-index">INDEX // 03</span>
           <h2 class="sec-heading">Work History</h2>
-          <p class="sec-note">
+          <p class="sec-note" data-i18n="career.note">
             Rekam jejak pengembangan sistem produksi sejak 2019.
           </p>
         </aside>
@@ -254,7 +260,7 @@
               <div class="career-detail">
                 <h3>IT Developer (Contract) &mdash; <span>PT Indoglobal Nusa Persada</span></h3>
                 <p class="career-loc">Cakung, Jakarta &bull; EdTech &amp; Lifestyle Ecosystem</p>
-                <p class="career-desc">
+                <p class="career-desc" data-i18n="career.job1">
                   Mengembangkan layanan backend mobile-web (Pintro Mart, Pintro Event, Pintro Donasi), modul pembayaran tanpa login terenkripsi OpenSSL &amp; Base32, engine notifikasi dinamis (if-else &amp; loops), serta fitur penarikan dana, cetak rapor, absensi kustom, dan laporan eksekutif pada BMS NG &amp; Pintro NG.
                 </p>
               </div>
@@ -265,7 +271,7 @@
               <div class="career-detail">
                 <h3>Backend Developer (Permanent) &mdash; <span>PT UKUR Kreasi Nusantara</span></h3>
                 <p class="career-loc">Tangerang &bull; B2B/B2C Marketplace &amp; Properti</p>
-                <p class="career-desc">
+                <p class="career-desc" data-i18n="career.job2">
                   Refactoring critical microservices (notifikasi, email, enkripsi) dari NestJS ke Golang; implementasi RabbitMQ message broker; serta membangun backend UKUR Properti &amp; UKUR Cari dari awal (sistem kredit listing, pembelian kredit, manajemen akun, dan integrasi Google Maps).
                 </p>
               </div>
@@ -276,7 +282,7 @@
               <div class="career-detail">
                 <h3>IT Developer (Permanent) &mdash; <span>PT Asian Sigma Technology</span></h3>
                 <p class="career-loc">Jakarta &bull; E-Commerce Platform</p>
-                <p class="career-desc">
+                <p class="career-desc" data-i18n="career.job3">
                   Integrasi payment gateway Stripe dan pengembangan fitur inti Tajimingo Web Apps (autentikasi, katalog produk, checkout, portal merchant untuk manajemen stok &amp; toko) dengan containerization Docker.
                 </p>
               </div>
@@ -287,7 +293,7 @@
               <div class="career-detail">
                 <h3>IT Developer (Contract) &mdash; <span>PT Kedaisayur Indonesia</span></h3>
                 <p class="career-loc">Jakarta &bull; Fresh Grocery &amp; Supply Chain</p>
-                <p class="career-desc">
+                <p class="career-desc" data-i18n="career.job4">
                   Integrasi 3 payment gateway utama (Midtrans, DOKU, Faspay) dan logistik Anteraja API, serta membangun modul rantai pasok terintegrasi (Customer Order, OMS, WMS, dan Proof of Delivery / POD) selama periode 18 bulan bersama tim QA dan 3 Product Managers.
                 </p>
               </div>
@@ -299,7 +305,7 @@
               <div class="career-detail">
                 <h3>Diploma III (D3), Computer Engineering &mdash; <span>Polytechnic of Harapan Bersama Tegal</span></h3>
                 <p class="career-loc">Tegal, Indonesia &bull; GPA: 3.45 / 4.00</p>
-                <p class="career-desc">
+                <p class="career-desc" data-i18n="career.edu">
                   Fokus pada prinsip rekayasa perangkat lunak praktis, manajemen basis data, analisis sistem, dan fundamental jaringan.
                 </p>
               </div>
@@ -315,7 +321,7 @@
         <aside class="section-aside">
           <span class="sec-index">INDEX // 04</span>
           <h2 class="sec-heading">Technical Stack</h2>
-          <p class="sec-note">
+          <p class="sec-note" data-i18n="stack.note">
             Bahasa pemrograman, framework, penyimpanan data, dan perangkat operasional.
           </p>
         </aside>
@@ -356,7 +362,7 @@
         </aside>
 
         <div class="section-main">
-          <p class="contact-lead">
+          <p class="contact-lead" data-i18n-html="contact.lead">
             Terbuka untuk diskusi arsitektur backend maupun peluang kolaborasi sebagai <strong>Senior Backend Developer</strong> (Remote, Hybrid, atau WFO).
           </p>
           <div class="contact-grid">
